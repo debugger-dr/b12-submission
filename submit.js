@@ -3,11 +3,11 @@ const https = require("https");
 
 // ✅ Replace with your real data
 const payload = {
-  action_run_link: "https://github.com/YOUR_USERNAME/YOUR_REPO/actions/runs/RUN_ID",
-  email: "nickzaidi07@gmail.com",
-  name: "Nick Zaidi",
+  action_run_link: "https://github.com/YOUR_USERNAME/b12-submission/actions/runs/123456789",
+  email: "harryahmad809@gmail.com",
+  name: "Harry Ahmad",
   repository_link: "https://github.com/YOUR_USERNAME/YOUR_REPO",
-  resume_link: "https://www.linkedin.com/in/nick-zade/",
+  resume_link: "https://www.linkedin.com/in/sharaz-ahmad-b436b4403/",
   timestamp: new Date().toISOString()
 };
 
